@@ -1,5 +1,6 @@
 /* activhome-server-switcher.js
- * v1.2.4
+ * v1.2.5
+ * CHANGELOG v1.2.5 : CORRECTIF INSTALLATION: hacs.json sans BOM (caractère invisible en tête de fichier) ; HACS refusait la mise à jour (« missing the hacs.json file »). Code de la carte inchangé.
  * Lovelace card: custom:activhome-server-switcher
  * Custom element: <activhome-server-switcher>
  *
